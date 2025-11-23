@@ -19,8 +19,11 @@ logs/
 .pnpm/
 pnpm-lock.yaml
 
-# Build directories (if you have any build process)
+# Build directories
 dist/
 build/
+.next/
+out/
 
-# Optional: Add any other file or folder that should be ignored
+# Test coverage
+coverage/
